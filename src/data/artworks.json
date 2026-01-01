@@ -1,0 +1,90 @@
+[
+  {
+    "id": "togo-001",
+    "qrCode": "TOG001",
+    "imageUrl": "https://images.unsplash.com/photo-1516981879613-9f5da904015f?w=800&auto=format&fit=crop",
+    "imageGallery": [
+      "https://images.unsplash.com/photo-1516981879613-9f5da904015f?w=800&auto=format&fit=crop"
+    ],
+    "category": "Architecture",
+    "translations": {
+      "fr": {
+        "title": "Maquette Tata Somba",
+        "description": "Le Tata Somba est une architecture forteresse typique du peuple Batammariba, située dans la région de Koutammakou (patrimoine UNESCO). Ces châteaux de terre servent à la fois d'habitation et de protection.",
+        "period": "XVIIe siècle - Présent",
+        "origin": "Togo - Région de la Kara",
+        "culturalContext": "Symbole de l'ingéniosité architecturale togolaise, le Tata Somba lie intimement la vie quotidienne, la spiritualité et la défense.",
+        "audioUrl": "/audio/tata-somba-fr.mp3"
+      }
+    },
+    "videoUrl": "/assets/videoplayback.mp4",
+    "createdAt": "N/A",
+    "featured": true
+  },
+  {
+    "id": "togo-002",
+    "qrCode": "TOG002",
+    "imageUrl": "https://images.unsplash.com/photo-1533038890463-54de9d64024c?w=800&auto=format&fit=crop",
+    "imageGallery": [
+      "https://images.unsplash.com/photo-1533038890463-54de9d64024c?w=800&auto=format&fit=crop"
+    ],
+    "category": "Sculpture",
+    "translations": {
+      "fr": {
+        "title": "Statue Erivala",
+        "description": "Les Erivala sont des figures de protection et de divination utilisées par les peuples Kabyè et Tem. Sculptées souvent dans du bois, elles sont chargées de force spirituelle.",
+        "period": "XIXe siècle",
+        "origin": "Togo - Région Centrale/Kara",
+        "culturalContext": "Ces statues jouent un rôle clé dans les rituels agraires et les cérémonies d'initiation (Evala/Akpema).",
+        "audioUrl": "/audio/erivala-fr.mp3"
+      }
+    },
+    "videoUrl": "/assets/videoplayback.mp4",
+    "createdAt": "1890",
+    "featured": true
+  },
+  {
+    "id": "togo-003",
+    "qrCode": "TOG003",
+    "imageUrl": "https://images.unsplash.com/photo-1535905557558-afc4877a26fc?w=800&auto=format&fit=crop",
+    "imageGallery": [
+      "https://images.unsplash.com/photo-1535905557558-afc4877a26fc?w=800&auto=format&fit=crop"
+    ],
+    "category": "Rituel",
+    "translations": {
+      "fr": {
+        "title": "Autel Vodun Legba",
+        "description": "Représentation de Legba, divinité messagère et gardienne des carrefours dans la tradition Vodun. On le retrouve à l'entrée des villages et des maisons pour la protection.",
+        "period": "Traditionnel",
+        "origin": "Togo - Région Maritime (Aneho)",
+        "culturalContext": "Le Vodun est une religion originaire du Togo et du Bénin, prônant l'harmonie entre le monde visible et invisible.",
+        "audioUrl": "/audio/legba-fr.mp3"
+      }
+    },
+    "videoUrl": "/assets/videoplayback.mp4",
+    "createdAt": "N/A",
+    "featured": true
+  },
+  {
+    "id": "togo-004",
+    "qrCode": "TOG004",
+    "imageUrl": "https://images.unsplash.com/photo-1614272828659-33b66804a259?w=800&auto=format&fit=crop",
+    "imageGallery": [
+      "https://images.unsplash.com/photo-1614272828659-33b66804a259?w=800&auto=format&fit=crop"
+    ],
+    "category": "Artisanat",
+    "translations": {
+      "fr": {
+        "title": "Pagne Tissé des Plateaux",
+        "description": "Tissu traditionnel en coton tissé à la main, typique de la région des Plateaux (Assahoun). Il est porté lors des grandes cérémonies coutumières.",
+        "period": "Contemporain",
+        "origin": "Togo - Région des Plateaux",
+        "culturalContext": "Le tissage est un savoir-faire ancestral transmis de génération en génération, symbole d'identité culturelle.",
+        "audioUrl": "/audio/pagne-fr.mp3"
+      }
+    },
+    "videoUrl": "/assets/videoplayback.mp4",
+    "createdAt": "2000",
+    "featured": false
+  }
+]
